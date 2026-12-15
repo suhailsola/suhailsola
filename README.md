@@ -45,17 +45,17 @@ I'm on a lifelong journey as a developer, always looking for new challenges and 
 <!--START_SECTION:waka-->
 
 ```rust
-From: 06 December 2026 - To: 13 December 2026
+From: 07 December 2026 - To: 14 December 2026
 
-Total Time: 21 hrs 39 mins
+Total Time: 21 hrs 11 mins
 
-TypeScript   13 hrs 57 mins        ████████████████░░░░░░░░░   64.47 %
-Bash         1 hr 15 mins          █▒░░░░░░░░░░░░░░░░░░░░░░░   05.81 %
-JavaScript   25 mins               ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.99 %
-Other        24 mins               ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.88 %
-CSS          19 mins               ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.50 %
-Git Config   8 mins                ░░░░░░░░░░░░░░░░░░░░░░░░░   00.62 %
-CSV          7 mins                ░░░░░░░░░░░░░░░░░░░░░░░░░   00.55 %
+TypeScript    13 hrs 51 mins        ████████████████▒░░░░░░░░   65.44 %
+Bash          1 hr 15 mins          █▒░░░░░░░░░░░░░░░░░░░░░░░   05.94 %
+JavaScript    24 mins               ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.94 %
+CSS           19 mins               ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.53 %
+Other         18 mins               ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.42 %
+Git Config    8 mins                ░░░░░░░░░░░░░░░░░░░░░░░░░   00.63 %
+CSV           7 mins                ░░░░░░░░░░░░░░░░░░░░░░░░░   00.57 %
 ```
 
 <!--END_SECTION:waka-->
