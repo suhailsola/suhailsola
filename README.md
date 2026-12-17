@@ -45,17 +45,17 @@ I'm on a lifelong journey as a developer, always looking for new challenges and 
 <!--START_SECTION:waka-->
 
 ```rust
-From: 08 December 2026 - To: 15 December 2026
+From: 09 December 2026 - To: 16 December 2026
 
-Total Time: 19 hrs 13 mins
+Total Time: 8 hrs 29 mins
 
-TypeScript    12 hrs 48 mins        ████████████████▓░░░░░░░░   66.66 %
-Python        1 hr 13 mins          █▓░░░░░░░░░░░░░░░░░░░░░░░   06.39 %
-Bash          32 mins               ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.78 %
-CSS           19 mins               ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.68 %
-Other         18 mins               ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.57 %
-HTML          12 mins               ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.06 %
-CSV           2 mins                ░░░░░░░░░░░░░░░░░░░░░░░░░   00.24 %
+TypeScript    3 hrs 28 mins         ██████████▒░░░░░░░░░░░░░░   40.99 %
+Python        1 hr 17 mins          ███▓░░░░░░░░░░░░░░░░░░░░░   15.26 %
+HTML          17 mins               █░░░░░░░░░░░░░░░░░░░░░░░░   03.44 %
+Other         15 mins               ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.96 %
+CSS           13 mins               ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.60 %
+Bash          8 mins                ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.61 %
+JavaScript    2 mins                ░░░░░░░░░░░░░░░░░░░░░░░░░   00.40 %
 ```
 
 <!--END_SECTION:waka-->
